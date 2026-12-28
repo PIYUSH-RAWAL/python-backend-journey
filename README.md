@@ -1,0 +1,22 @@
+# Python Backend Journey (Days 1–20)
+
+- [x] **Day 1:** Install Python 3.14, VS Code, Git, create GitHub repo & push `day01.py`
+- [ ] **Day 2:** Variables, data types, f-strings & string methods
+- [ ] **Day 3:** Conditionals, loops & CLI calculator
+- [ ] **Day 4:** Lists, tuples, comprehensions & CLI To-Do list
+- [ ] **Day 5:** Dictionaries, sets & nested Contact Book
+- [ ] **Day 6:** Functions, `*args`/`**kwargs` & refactor Contact Book
+- [ ] **Day 7:** Exception handling (`try`/`except`) & input validation
+- [ ] **Day 8:** File handling & saving data with JSON
+- [ ] **Day 9:** Modules, virtual environments (`venv`) & `.gitignore`
+- [ ] **Day 10:** Build & push CLI Expense Tracker
+- [ ] **Day 11:** Classes, `__init__`, `self` & `Book`/`User` classes
+- [ ] **Day 12:** Dunder methods (`__str__`) & `@property`
+- [ ] **Day 13:** Inheritance & `super()` (`Customer` vs `Admin`)
+- [ ] **Day 14:** OOP Bookstore system (Part 1: `Book`, `Cart`, `Order`)
+- [ ] **Day 15:** OOP Bookstore system (Part 2: JSON & GitHub push)
+- [ ] **Day 16:** Git branching, Pull Requests & merge conflicts
+- [ ] **Day 17:** Clean up & push existing Flask TTS project
+- [ ] **Day 18:** Basic HTML forms & tables for backend devs
+- [ ] **Day 19:** Basic CSS & HTTP request/response fundamentals
+- [ ] **Day 20:** Python interview drills & GitHub profile check
